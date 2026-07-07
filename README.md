@@ -1,353 +1,208 @@
+```html
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SportZone</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taekwondo - Arte Marcial Coreana</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-: Arial, sans-serif;
+        }
 
-<style>
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-font-family:Poppins,sans-serif;
-scroll-behavior:smooth;
-}
+        body {
+            background: #f4f4f4;
+            color: #222;
+        }
 
-body{
-background:#0f172a;
-color:white;
-}
+        header {
+            background: #111;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
 
-header{
-background:#111827;
-padding:20px 8%;
-display:flex;
-justify-content:space-between;
-align-items:center;
-position:sticky;
-top:0;
-}
+        header h1 {
+            font-size: 40px;
+        }
 
-nav a{
-color:white;
-text-decoration:none;
-margin-left:20px;
-font-weight:bold;
-}
+        nav {
+            background: #d90429;
+            padding: 15px;
+            text-align: center;
+        }
 
-.hero{
-display:flex;
-justify-content:center;
-align-items:center;
-padding:80px 8%;
-flex-wrap:wrap;
-gap:40px;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
 
-.hero img{
-width:450px;
-border-radius:20px;
-}
+        section {
+            padding: 40px;
+            max-width: 1000px;
+            margin: auto;
+        }
 
-.hero-text{
-max-width:500px;
-}
+        h2 {
+            color: #d90429;
+            margin-bottom: 20px;
+        }
 
-.hero h1{
-font-size:55px;
-margin-bottom:20px;
-}
+        .imagem {
+            width: 100%;
+            max-height: 400px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
 
-.hero p{
-margin-bottom:25px;
-line-height:1.6;
-}
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
 
-button{
-padding:15px 30px;
-border:none;
-border-radius:40px;
-background:#22c55e;
-font-size:17px;
-cursor:pointer;
-font-weight:bold;
-}
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            flex: 1;
+            min-width: 250px;
+            box-shadow: 0 0 10px #ccc;
+        }
 
-section{
-padding:70px 8%;
-}
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
 
-h2{
-text-align:center;
-margin-bottom:40px;
-font-size:40px;
-}
-
-.cards{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:25px;
-}
-
-.card{
-background:#1e293b;
-padding:25px;
-border-radius:15px;
-transition:.4s;
-}
-
-.card:hover{
-transform:translateY(-10px);
-background:#22c55e;
-}
-
-.galeria{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
-}
-
-.galeria img{
-width:100%;
-height:220px;
-object-fit:cover;
-border-radius:15px;
-}
-
-.numeros{
-display:flex;
-justify-content:center;
-gap:60px;
-flex-wrap:wrap;
-text-align:center;
-}
-
-.numero{
-font-size:50px;
-font-weight:bold;
-color:#22c55e;
-}
-
-footer{
-background:#111827;
-text-align:center;
-padding:25px;
-margin-top:50px;
-}
-
-form{
-max-width:500px;
-margin:auto;
-display:flex;
-flex-direction:column;
-gap:15px;
-}
-
-input,textarea{
-padding:15px;
-border:none;
-border-radius:10px;
-}
-
-@media(max-width:800px){
-
-.hero h1{
-font-size:40px;
-}
-
-.hero img{
-width:100%;
-}
-
-}
-</style>
-
+        ul {
+            margin-left: 20px;
+        }
+    </style>
 </head>
 
 <body>
 
 <header>
-
-<h2>SportZone</h2>
-
-<nav>
-
-<a href="#">Início</a>
-<a href="#esportes">Esportes</a>
-<a href="#galeria">Galeria</a>
-<a href="#contato">Contato</a>
-
-</nav>
-
+    <h1>🥋 Taekwondo</h1>
+    <p>A arte marcial coreana dos chutes e da disciplina</p>
 </header>
 
-<section class="hero">
+<nav>
+    <a href="#historia">História</a>
+    <a href="#modalidades">Modalidades</a>
+    <a href="#beneficios">Benefícios</a>
+</nav>
 
-<div class="hero-text">
 
-<h1>Viva o esporte.</h1>
+<section id="historia">
+
+<h2>História do Taekwondo</h2>
+
+<img class="imagem" 
+src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Taekwondo_training.jpg/800px-Taekwondo_training.jpg">
 
 <p>
-Acompanhe modalidades esportivas, descubra dicas de treino
-e inspire-se para manter uma vida saudável.
+O Taekwondo é uma arte marcial criada na Coreia, conhecida principalmente
+pelos seus chutes rápidos, movimentos de defesa e disciplina.
+A palavra Taekwondo significa:
 </p>
 
-<button>Começar</button>
+<ul>
+    <li><b>Tae:</b> pés e chutes</li>
+    <li><b>Kwon:</b> mãos e golpes</li>
+    <li><b>Do:</b> caminho ou disciplina</li>
+</ul>
 
-</div>
-
-<img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=900">
+<p>
+Além de uma luta, o Taekwondo ensina respeito, concentração,
+autocontrole e perseverança.
+</p>
 
 </section>
 
-<section id="esportes">
 
-<h2>Modalidades</h2>
+<section id="modalidades">
+
+<h2>Modalidades do Taekwondo</h2>
 
 <div class="cards">
 
 <div class="card">
-<h3>⚽ Futebol</h3>
-<p>O esporte mais popular do mundo.</p>
+<h3>🥇 Kyorugi (Combate)</h3>
+<p>
+É a modalidade de luta entre dois atletas.
+O objetivo é marcar pontos usando técnicas de chutes e golpes permitidos.
+</p>
 </div>
 
-<div class="card">
-<h3>🏀 Basquete</h3>
-<p>Velocidade, estratégia e emoção.</p>
-</div>
 
 <div class="card">
-<h3>🏐 Vôlei</h3>
-<p>Precisão e trabalho em equipe.</p>
+<h3>🥋 Poomsae</h3>
+<p>
+São sequências de movimentos que simulam ataques e defesas contra
+adversários imaginários, avaliando técnica e precisão.
+</p>
 </div>
 
-<div class="card">
-<h3>🏃 Atletismo</h3>
-<p>Superação e desempenho físico.</p>
-</div>
 
 <div class="card">
-<h3>🚴 Ciclismo</h3>
-<p>Resistência e aventura.</p>
-</div>
-
-<div class="card">
-<h3>🏊 Natação</h3>
-<p>Saúde, técnica e condicionamento.</p>
+<h3>💪 Quebramento</h3>
+<p>
+Modalidade onde o praticante demonstra força e técnica quebrando
+objetos como tábuas.
+</p>
 </div>
 
 </div>
 
 </section>
 
-<section id="galeria">
 
-<h2>Galeria</h2>
+<section id="beneficios">
 
-<div class="galeria">
+<h2>Benefícios do Taekwondo</h2>
 
-<img src="https://images.unsplash.com/photo-1517466787929-bc90951d0974?w=700">
+<img class="imagem"
+src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Taekwondo_kick.jpg/800px-Taekwondo_kick.jpg">
 
-<img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=700">
-
-<img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=700">
-
-<img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=700">
-
-</div>
+<ul>
+    <li>Melhora do condicionamento físico</li>
+    <li>Aumento da flexibilidade</li>
+    <li>Desenvolvimento da disciplina</li>
+    <li>Maior confiança e concentração</li>
+    <li>Aprendizado de defesa pessoal</li>
+</ul>
 
 </section>
+
 
 <section>
 
-<h2>Nossa Comunidade</h2>
+<h2>Conclusão</h2>
 
-<div class="numeros">
-
-<div>
-
-<div class="numero" id="a">0</div>
-
-<p>Atletas</p>
-
-</div>
-
-<div>
-
-<div class="numero" id="b">0</div>
-
-<p>Eventos</p>
-
-</div>
-
-<div>
-
-<div class="numero" id="c">0</div>
-
-<p>Treinos</p>
-
-</div>
-
-</div>
+<p>
+O Taekwondo é muito mais do que uma luta: é uma filosofia de vida baseada
+em respeito, disciplina e evolução pessoal. Milhões de pessoas praticam
+essa arte marcial em todo o mundo.
+</p>
 
 </section>
 
-<section id="contato">
-
-<h2>Contato</h2>
-
-<form>
-
-<input placeholder="Nome">
-
-<input type="email" placeholder="Email">
-
-<textarea rows="5" placeholder="Mensagem"></textarea>
-
-<button>Enviar</button>
-
-</form>
-
-</section>
 
 <footer>
-
-<p>© 2026 SportZone | Projeto HTML + CSS + JavaScript</p>
-
+<p>Site criado para apresentação sobre Taekwondo - 2026</p>
 </footer>
-
-<script>
-
-function contador(id,max){
-
-let n=0;
-
-let tempo=setInterval(()=>{
-
-n++;
-
-document.getElementById(id).innerHTML=n;
-
-if(n>=max){
-
-clearInterval(tempo);
-
-}
-
-},8);
-
-}
-
-contador("a",800);
-
-contador("b",150);
-
-contador("c",3000);
-
-</script>
 
 </body>
 </html>
+```
